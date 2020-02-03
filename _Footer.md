@@ -1,0 +1,1 @@
+Licensed under the [MIT License](https://mit-license.org). Copyright © 2020 Pranav Karawale. | [Website](https://teddy.js.org)
