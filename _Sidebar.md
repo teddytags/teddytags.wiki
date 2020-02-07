@@ -6,6 +6,7 @@
 2. ## [API](./API)
 - [API for TeddyTags](./API/#api-for-teddytags)
 - [Table Of Contents](./API/#table-of-contents)
+- [Constructor](./API#constructor)
   * [Parameters](./API/#parameters)
   * [Example](./API/#example)
 - [Class Properties](./API/#class-properties)
