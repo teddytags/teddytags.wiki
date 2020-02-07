@@ -21,7 +21,7 @@ class TeddyTags
 
 ---
 
- Constructor
+# Constructor
 
 ```javascript
 new TeddyTags(selector)
