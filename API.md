@@ -4,10 +4,10 @@
 - [API for TeddyTags](#api-for-teddytags)
 - [Table Of Contents](#table-of-contents)
   * [Parameters](#parameters)
-  * [Example](#example-)
+  * [Example](#example)
 - [Class Properties](#class-properties)
 - [Functions](#functions)
-  * [`set()`](#-set---)
+  * [`set()`](#set)
     + [Parameters](#parameters-1)
     + [Example](#example--1)
 
