@@ -3,6 +3,7 @@
 # Table Of Contents
 - [API for TeddyTags](#api-for-teddytags)
 - [Table Of Contents](#table-of-contents)
+- [Constructor](#constructor)
   * [Parameters](#parameters)
   * [Example](#example)
 - [Class Properties](#class-properties)
